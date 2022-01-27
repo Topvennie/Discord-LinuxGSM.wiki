@@ -6,8 +6,6 @@
 - Booleans (true or false) can be written as booleans, strings or simple 1 and 0
 
 # Settings.json
-## Remarks
-
 ## Reference Table
 | Field | Type | Requirements | Notes |
 |-------|------|--------------|-------|
