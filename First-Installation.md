@@ -1,0 +1,26 @@
+# Installation Requirements
+## Ubuntu
+If you already have python 3.9+ installed skipt to step 2
+
+1. Install Python
+```
+sudo add-apt-repository ppa:deadsnakes/ppa 
+sudo apt update 
+sudo apt install python3.9 
+```
+Use the command `python3.9 -V ` to verify that the installation was successful
+
+2. Install Python dependencies
+```
+python3.9 -m pip install -r requirements.txt
+```
+# Configuration
+## servers.json
+Open `servers.json` located in the directory `configs`
+Set a custom prefix
+Set a bot token. If you don't know how to get one follow this (tutorial)[https://www.writebots.com/discord-bot-token/] but do **not** invite the bot to your server.
+Set the server id
+Set at least one staff role (head admin, admin or moderator)
+
+## commands.json
+## servers.json
