@@ -6,7 +6,7 @@
 - Booleans (true or false) can be written as booleans, strings or simple 1 and 0
 
 # Settings.json
-## Reference Table
+### Reference Table
 | Field | Type | Requirements | Notes |
 |-------|------|--------------|-------|
 | `prefix` | string | required | |
@@ -20,12 +20,12 @@
 | `embed colour` | list | required | The colour of the embeds that the bot sends. Has to be a list consisting of three integers each between 0 and 255 representing rgb values |
 
 # Commands.json
-## Remarks
+### Remarks
 - Extremely flexible and allows you to do close to any task as long as it ends
 - Be carefull when adding new commands. If you don't have a lot of linux knowledge stick to server commands and the built in commands
 - The key value is used as it's name and is the value you need to reference to inside servers.json
 
-## Reference Table
+### Reference Table
 | Field | Type | Requirements | Notes |
 |-------|------|--------------|-------|
 | `server_command` | boolean | required | If the command is a built in command by LinuxGSM aka it's used on the server file or it's a regular linux command |
@@ -34,7 +34,7 @@
 | `strip user input` | boolean | required | Whether to check the users input. Generally recommended if you require input as it prevents users from executing a command in a different directory than the intented |
 
 # Servers.json
-## Reference Table 
+### Reference Table 
 | Field | Type | Requirements | Notes |
 |-------|------|--------------|-------|
 | `name` | string | required | The name of the server |
