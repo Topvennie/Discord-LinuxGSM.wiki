@@ -15,11 +15,11 @@ Use the command `python3.9 -V ` to verify that the installation was successful
 python3.9 -m pip install -r requirements.txt
 ```
 # Configuration
-### servers.json
-Open `servers.json` located in the directory `configs`
-Set a custom prefix
-Set a bot token. If you don't know how to get one follow this (tutorial)[https://www.writebots.com/discord-bot-token/] but do **not** invite the bot to your server.
-Set the server id
+### settings.json
+Open `servers.json` located in the directory `configs` \
+Set a custom prefix \
+Set a bot token. If you don't know how to get one follow this (tutorial)[https://www.writebots.com/discord-bot-token/] but do **not** invite the bot to your server \
+Set the server id \
 Set at least one staff role (head admin, admin or moderator)
 
 ### commands.json
