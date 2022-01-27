@@ -1,6 +1,6 @@
 # General
-- Every configuration file is located inside /configs/
-- Inside /configs/ there's a subdirectory /configs/examples/ which gives an example on how the setup of a csgo server would look like
+- Every configuration file is located inside [configs/](https://github.com/Topvennie/Discord-LinuxGSM/tree/main/configs)
+- Inside [configs/](https://github.com/Topvennie/Discord-LinuxGSM/tree/main/configs) there's a subdirectory [configs/examples/](https://github.com/Topvennie/Discord-LinuxGSM/tree/main/configs/examples) which gives an example on how the setup of a csgo server would look like
 - Strings always need to enclosed by either dubble or single quotes. 
 - Numbers can be written as an integer or as an string
 - Booleans (true or false) can be written as booleans, strings or simple 1 and 0
