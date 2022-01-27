@@ -30,7 +30,7 @@
 ## Reference Table
 | Field | Type | Requirements | Notes |
 |-------|------|--------------|-------|
-| `server_command` | boolean | required | If the command is a built in command by LinuxGSM aka it's used on the server file or if it's a regular linux command |
+| `server_command` | boolean | required | If the command is a built in command by LinuxGSM aka it's used on the server file or it's a regular linux command |
 | `command` | string | required | The actual command that's used. If you need users input you can add {}. Each set a bracket will be replaced by an input given by the user |
 | `require path` | boolean | required | If the command uses a different path than the one specified by the server. Generally needed if it's a server command |
 | `strip user input` | boolean | required | Whether to check the users input. Generally recommended if you require input as it prevents users from executing a command in a different directory than the intented |
