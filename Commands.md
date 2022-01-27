@@ -4,6 +4,7 @@
 - Built in commands have reserved names. This means that none of your servers can have the same name as one of the built in command
 
 # Built In
+### Reference Table
 | command | arguments | description |
 |---------|-----------|-------------|
 | `[p]restart` | | Will restart the bot. Note that this does not restarts the linux proces but it reloads all the code |
@@ -18,3 +19,6 @@
 | `[p]setembedcolour` | int int int | Sets a new embed colour. Specify the rgb values by 3 numbers seperated by a space |
 
 # Server Commands
+### Remarks
+- Each server added to servers.json becomes a new command
+- To see all the server commands type `[p]{server name}` and replace {server name} by the server name
