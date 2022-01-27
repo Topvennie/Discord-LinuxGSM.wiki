@@ -1,1 +1,1 @@
-[Github Page](https://github.com/Topvennie/Discord-LinuxGSM)
+[Discord-LinuxGSM](https://github.com/Topvennie/Discord-LinuxGSM)
