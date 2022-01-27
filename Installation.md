@@ -10,7 +10,12 @@ sudo apt install python3.9
 ```
 Use the command `python3.9 -V ` to verify that the installation was successful
 
-2. Install Python dependencies
+2. Download the git repository and upload the files to your linux machine
+
+3. Make sure that every file (that you just downloaded and uploaded) has the right permissions \
+If you don't know how to check the permissions or don't know which permissions to give then follow the [permissions](https://github.com/Topvennie/Discord-LinuxGSM/wiki/Permissions#linux-permissions) wiki page
+
+4. Install Python dependencies
 ```
 python3.9 -m pip install -r requirements.txt
 ```
