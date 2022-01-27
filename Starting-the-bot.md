@@ -1,5 +1,5 @@
 # First Time
-If it's the first time starting the bot run the command with root privileges
+If it's the first time starting the bot run the command with root privileges <br\>
 `python3.9 discordLinuxGSM.py`
 to start the bot. 
 When the bot starts without any errors you can invite the bot with the link printed in the console
