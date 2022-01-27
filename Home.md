@@ -1,1 +1,2 @@
-Welcome to the Discord-LinuxGSM wiki!
+# Discord-LinuxGSM WIKI
+
