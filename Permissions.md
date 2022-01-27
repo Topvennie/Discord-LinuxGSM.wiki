@@ -1,0 +1,2 @@
+# Discord Permissions
+# Linux Permissions
