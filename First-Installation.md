@@ -16,11 +16,11 @@ python3.9 -m pip install -r requirements.txt
 ```
 # Configuration
 ### settings.json
-Open `servers.json` located in the directory `configs` \
-Set a custom prefix \
-Set a bot token. If you don't know how to get one follow this (tutorial)[https://www.writebots.com/discord-bot-token/] but do **not** invite the bot to your server \
-Set the server id \
-Set at least one staff role (head admin, admin or moderator)
+3. Open `servers.json` located in the directory `configs` \
+4. Set a custom prefix \
+5. Set a bot token. If you don't know how to get one follow this (tutorial)[https://www.writebots.com/discord-bot-token/] but do **not** invite the bot to your server \
+6. Set the server id \
+7. Set at least one staff role (head admin, admin or moderator)
 
 ### commands.json
 Don't change anything for now
